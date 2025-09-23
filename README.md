@@ -2,7 +2,7 @@
 
 This project builds a sports match outcome prediction model using machine learning. It leverages historical match data, applies feature engineering (like rolling averages), and trains a classifier to forecast future results.
 
-# Features #
+## Features ##
 
 Data Handling: Uses pandas for data processing and cleaning.
 
@@ -12,7 +12,7 @@ Machine Learning Model: Trains a RandomForestClassifier from scikit-learn to pre
 
 Evaluation Metrics: Computes accuracy and precision to assess model performance.
 
-Custom Utilities:
+## Custom Utilities: ##
 
 rolling_averages() for creating rolling statistics per team.
 
@@ -20,7 +20,7 @@ make_predictions() to train and test the model.
 
 MissingDict class to handle missing values gracefully.
 
-# Tech Stack #
+## Tech Stack ##
 
 Python
 
@@ -28,7 +28,7 @@ pandas
 
 scikit-learn
 
-# Next Steps #
+## Next Steps ##
 
 Experiment with additional ML models (e.g., XGBoost, Logistic Regression).
 
