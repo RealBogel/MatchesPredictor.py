@@ -20,7 +20,7 @@ make_predictions() to train and test the model.
 
 MissingDict class to handle missing values gracefully.
 
-🛠️ Tech Stack
+# Tech Stack #
 
 Python
 
@@ -28,7 +28,7 @@ pandas
 
 scikit-learn
 
-🚀 Next Steps
+# Next Steps #
 
 Experiment with additional ML models (e.g., XGBoost, Logistic Regression).
 
